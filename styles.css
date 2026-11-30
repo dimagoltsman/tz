@@ -338,6 +338,24 @@ footer {
   font-size: 1rem;
 }
 
+/* ---------- FOR SALE ---------- */
+.forsale {
+  text-align: center;
+  padding: 22px 20px;
+  background: linear-gradient(90deg, var(--flame-hot), var(--flame));
+  border-top: 3px solid rgba(255, 255, 255, 0.5);
+}
+
+.forsale-text {
+  font-weight: 700;
+  font-size: clamp(1rem, 2.6vw, 1.25rem);
+  color: var(--likud-blue-deep);
+}
+
+.forsale-text strong {
+  font-weight: 900;
+}
+
 /* ---------- FOOTER ---------- */
 .footer {
   text-align: center;
