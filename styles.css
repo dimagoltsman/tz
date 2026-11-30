@@ -61,15 +61,15 @@ footer {
     linear-gradient(135deg, rgba(11, 78, 162, 0.1), rgba(23, 102, 214, 0.06));
 }
 
-.flame {
+.emblem {
   font-size: clamp(64px, 14vw, 150px);
   line-height: 1;
   filter: drop-shadow(0 12px 24px rgba(11, 78, 162, 0.35));
-  animation: flicker 2.2s ease-in-out infinite;
-  transform-origin: center bottom;
+  animation: wobble 2.6s ease-in-out infinite;
+  transform-origin: center center;
 }
 
-@keyframes flicker {
+@keyframes wobble {
   0%, 100% { transform: scale(1) rotate(-1deg); }
   25% { transform: scale(1.06) rotate(1.5deg); }
   50% { transform: scale(0.97) rotate(-1.5deg); }
@@ -246,7 +246,7 @@ footer {
 }
 
 .ticker-track span::before {
-  content: "🔥 ";
+  content: "✂️ ";
 }
 
 @keyframes slide {
@@ -369,7 +369,7 @@ footer {
 
 .motto::before,
 .motto::after {
-  content: "🔥";
+  content: "✂️";
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
@@ -446,9 +446,9 @@ footer {
   color: #d7e2ff;
 }
 
-.footer-flame {
+.footer-emblem {
   font-size: 2.4rem;
-  animation: flicker 2.2s ease-in-out infinite;
+  animation: wobble 2.6s ease-in-out infinite;
 }
 
 .footer-slogan {
@@ -484,8 +484,8 @@ footer {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .flame,
-  .footer-flame,
+  .emblem,
+  .footer-emblem,
   .ticker-track {
     animation: none;
   }
