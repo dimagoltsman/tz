@@ -341,9 +341,31 @@ footer {
 /* ---------- FOR SALE ---------- */
 .forsale {
   text-align: center;
-  padding: 22px 20px;
+  padding: 26px 20px;
   background: linear-gradient(90deg, var(--flame-hot), var(--flame));
   border-top: 3px solid rgba(255, 255, 255, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.forsale-btn {
+  display: inline-block;
+  background: var(--white);
+  color: var(--likud-blue-deep);
+  font-weight: 900;
+  font-size: 1.05rem;
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 999px;
+  box-shadow: 0 10px 24px rgba(6, 36, 90, 0.22);
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.forsale-btn:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 14px 30px rgba(6, 36, 90, 0.3);
 }
 
 .forsale-text {
