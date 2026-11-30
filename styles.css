@@ -189,6 +189,14 @@ footer {
   line-height: 1;
 }
 
+.ballot-h {
+  display: inline-block;
+  color: #d62828;
+  font-size: 0.82em;
+  transform: rotate(9deg);
+  margin-inline-start: 4px;
+}
+
 .ballot-note {
   margin-top: 12px;
   font-size: 0.78rem;
